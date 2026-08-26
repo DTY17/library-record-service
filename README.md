@@ -1,11 +1,12 @@
 # 📚 Record Service
 
-## 👤 Student Information
+# 👤 Student Information
 
 - **Student Name:** Dinan ThemikA  
 - **Student Number:** 241722003  
 - **Slack Handle:** *(Not provided)*  
-- **GCP Project ID:**
+- **GCP Project ID:** graceful-system-415016
+  
 The **Record Service** is a Spring Boot microservice responsible for managing library borrowing and returning records. It provides RESTful APIs to create, update, delete, and query records associated with users and books.
 
 The service uses **MongoDB** for data persistence, **Eureka Server** for service discovery, and **Spring Cloud Config** for centralized configuration.
